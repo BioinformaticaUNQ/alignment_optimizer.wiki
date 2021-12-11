@@ -22,7 +22,7 @@ $ python src/project_alignment_optimizer/program/main.py
 
 # COMMANDS:
 # Run alignment:
-$ python src/project_alignment_optimizer/program/main.py align -f {FILE_PATH.fasta} -qs {QUERY_SEQUENCE_HEADER}
+$ python src/project_alignment_optimizer/program/main.py align -f {FILE_PATH.fasta} -qsh {QUERY_SEQUENCE_HEADER} -hsp {HOMOLOGOUS_SEQUENCES_PATH}
 
 # Run config -h (get config helper):
 $ python src/project_alignment_optimizer/program/main.py config -h
