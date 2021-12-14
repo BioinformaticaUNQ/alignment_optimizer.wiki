@@ -30,8 +30,6 @@ To determine if one alignment is better than another, a score calculation is per
 Filters the sequence that contributes the most gap to the “query” sequence.
 ### Algorithm 2: 
 Filters the sequence with the most gaps in the alignment.
-### Algorithm 3: 
-Adds a homologous sequence to the alignment.
 
 <br>
 In the event that one of the three algorithms improves the alignment, it tries again to improve from the first one.
