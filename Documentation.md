@@ -32,6 +32,7 @@ This command receives as an argument:
 This command receives as an argument:
 * This command does not receive arguments, since it is only used to see information about the current parameters and those that come by default. <br>
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/constants_example_2.jpg">
+
 **CONFIGURATION FILE CONFIG.ENV**
 <br>
 <br>
