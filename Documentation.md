@@ -10,7 +10,7 @@ Each section is explained in detail below.
 
 //////////////////////////////////////////////////////////////////
 
-- CONFIGURACION DE PARAMETROS
+###  ARGUMENT CONFIGURATION
 <br>
 <br>
 The program receives the incoming arguments for execution:
@@ -39,7 +39,7 @@ Then we have the configuration arguments of the config.env file for the executio
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/constants_example_1.jpg">
 <br>
 <br>
-- GENERACION DE LAS SECUENCIAS HOMOLOGAS
+### GENERATION OF APPROVAL SEQUENCES
 <br>
 <br>
 Generation of homologous sequences, the program has two ways to search:
