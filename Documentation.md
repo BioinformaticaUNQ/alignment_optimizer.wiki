@@ -29,7 +29,7 @@ Then we have the configuration arguments of the config.env file for the executio
 * -v: Value for the key.
 <br>
 <br>
-###  CONFIGURATION FILE  ** config.env**  <br>
+###  CONFIGURATION FILE  **config.env**  <br>
 
 The values that you can change for the execution are these (except PATH, QUERY_SEQUENCE_HEADER and HOMOLOGOUS_SEQUENCES_PATH that are taken from the arguments passed through the console): <br>
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/constants_example_1.jpg">
