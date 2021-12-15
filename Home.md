@@ -7,7 +7,7 @@ The criteria used to select the worst sequence in the alignment is the following
 * Sequence that provides more gaps to the alignment.
 * Sequence that own more gaps in the alignment.
 
-As the main objective is to improve the alignment, is developed the feature to inject homologous sequences in the general alignment. This feature is optional. The homologous sequences can be provided by a local file or a external database.
+As the main objective is to improve the alignment, is developed the feature to inject homologous sequences in the general alignment. This feature is optional. The homologous sequences can be provided by a local file or a external database (Entrez).
 
 
 The results are delivered in a Newick tree and a final alignment as output files. A phylogenetic tree is shown in the console.
