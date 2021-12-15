@@ -31,17 +31,28 @@ Then we have the configuration arguments of the config.env file for the executio
 * -v: Value for the key.
 <br>
 <br>
-- ARGUMENTOS VALIDOS
 - CARGA DEL FASTA
-- GENERACION DE LAS SECUENCIAS HOMOLOGAS
 - ¿?
 
 //////////////////////////////////////////////////////////////////
 
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/constants_example_1.jpg">
-
+<br>
+<br>
+- GENERACION DE LAS SECUENCIAS HOMOLOGAS
+<br>
+<br>
+Generation of homologous sequences, the program has two ways to search:
+<br>
+* ENTREZ.
+<br>
+* File .fasta (passed by argument (-hsp) when executing).
+<br>
+<br>
+By default, it is set to search for ENTREZ
 ***
-
+<br>
+<br>
 ## 2) Filters and alignment improvements
 
 In this stage, two algorithms are carried out seeking to improve the initial alignment provided by the user. To determine if one alignment is better than another, a score calculation is performed using the CLUSTALW tool. This can be parameterized by the values loaded in the first stage.
