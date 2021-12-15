@@ -12,7 +12,7 @@ Each section is explained in detail below.
 <br>
 <br>
 Program commands: <br>
-* **align** <br>
+**align** <br>
 This command receives as an argument:<br>
 * -f / --file: Path to the align file.<br>
 * -qs: Query sequence header name.<br>
