@@ -26,6 +26,9 @@ This command receives as an argument:<br>
 * -k: Key from the config.env file.<br>
 * -v: Value for the key.<br>
 <br>
+_Valid keys to change :['ADMIT_HOMOLOGOUS', 'MATCH', 'MISMATCH', 'GAP_PENALTY', 'FILE_FORMAT', 'MIN_SEQUENCES', 'DB_HOMOLOGOUS_SEQUENCES', 'N_HOMOLOGOUS_SEQUENCES', 'PURIFY_START', 'PURIFY_END', 'GAPOPEN', 'GAPEXT', 'MATRIX']_
+<br>
+<br>
 ###  CONFIGURATION FILE CONFIG.ENV <br>
 
 The values that you can change for the execution are these (except PATH, QUERY_SEQUENCE_HEADER and HOMOLOGOUS_SEQUENCES_PATH that are taken from the arguments passed through the console): <br>
