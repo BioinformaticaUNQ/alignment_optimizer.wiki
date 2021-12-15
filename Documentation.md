@@ -8,8 +8,6 @@ Each section is explained in detail below.
 
 ## 1) Parameter settings and file upload
 
-//////////////////////////////////////////////////////////////////
-
 ###  ARGUMENT CONFIGURATION
 <br>
 <br>
