@@ -6,53 +6,47 @@ Each section is explained in detail below.
 
 ***
 
-## 1) Parameter settings and file upload
+## 1) COMMANDS AND ARGUMENT FOR PROGRAM
 
-###  COMMANDS AND ARGUMENT FOR PROGRAM
-<br>
-<br>
-Program commands: <br>
-1. align <br>
-<br>
->  This command receives as an argument:<br>
->  -f / --file: Path to the align file.<br>
->  -qs: Query sequence header name.<br>
->  -hsp: Path to the homologous sequences .fasta file (requires ADMIT_HOMOLOGOUS parameter enabled).<br>
+**PROGRAM COMMANDS**
+
+1. align 
+
+
+This command receives as an argument:
+* -f / --file: Path to the align file.
+* -qs: Query sequence header name.
+* -hsp: Path to the homologous sequences .fasta file (requires ADMIT_HOMOLOGOUS parameter enabled).
  
-<br>
-2. config <br>
-This command receives as an argument:<br>
-* -r: Reset the config.env file to default.<br>
-* -k: Key from the config.env file.<br>
-* -v: Value for the key.<br>
-<br>
-_Valid keys to change :['ADMIT_HOMOLOGOUS', 'MATCH', 'MISMATCH', 'GAP_PENALTY', 'FILE_FORMAT', 'MIN_SEQUENCES', 'DB_HOMOLOGOUS_SEQUENCES', 'N_HOMOLOGOUS_SEQUENCES', 'PURIFY_START', 'PURIFY_END', 'GAPOPEN', 'GAPEXT', 'MATRIX']_
-<br>
-<br>
-###  CONFIGURATION FILE CONFIG.ENV <br>
+2. config 
 
+This command receives as an argument:
+* -r: Reset the config.env file to default.
+* -k: Key from the config.env file.
+* -v: Value for the key.
+
+> Valid keys to change :['ADMIT_HOMOLOGOUS', 'MATCH', 'MISMATCH', 'GAP_PENALTY', 'FILE_FORMAT', 'MIN_SEQUENCES', 'DB_HOMOLOGOUS_SEQUENCES', 'N_HOMOLOGOUS_SEQUENCES', 'PURIFY_START', 'PURIFY_END', 'GAPOPEN', 'GAPEXT', 'MATRIX']
+
+**CONFIGURATION FILE CONFIG.ENV**
+<br>
+<br>
 The values that you can change for the execution are these (except PATH, QUERY_SEQUENCE_HEADER and HOMOLOGOUS_SEQUENCES_PATH that are taken from the arguments passed through the console): <br>
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/constants_example_1.jpg">
-<br>
-<br>
-###  GENERATION OF HOMOLOGOUS SEQUENCES
+
+**GENERATION OF HOMOLOGOUS SEQUENCES**
 <br>
 <br>
 Generation of homologous sequences, the program has two ways to search:
 <br>
 * ENTREZ.
-<br>
 * File .fasta (passed by argument (-hsp) when executing).
-<br>
-<br>
-By default, it is set to search for ENTREZ.<br>
-The sequences will be searched if it is configured in such a way that ADMIT_HOMOLOGOUS is set to 1 (Yes)
-***
+
+> By default, it is set to search for ENTREZ.<br>
+> The sequences will be searched if it is configured in such a way that ADMIT_HOMOLOGOUS is set to 1 (Yes)
 <br>
 <br>
 //////////////////////////////////////////////////////////////////
-<br>
-<br>
+
 ## 2) Filters and alignment improvements
 
 In this stage, two algorithms are carried out seeking to improve the initial alignment provided by the user. To determine if one alignment is better than another, a score calculation is performed using the CLUSTALW tool. This can be parameterized by the values loaded in the first stage.
