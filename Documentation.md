@@ -29,7 +29,7 @@ Then we have the configuration arguments of the config.env file for the executio
 * -v: Value for the key.
 <br>
 <br>
-- CARGA DEL FASTA
+###  CONFIGURATION FILE config.env
 - ¿?
 
 //////////////////////////////////////////////////////////////////
@@ -37,7 +37,7 @@ Then we have the configuration arguments of the config.env file for the executio
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/constants_example_1.jpg">
 <br>
 <br>
-### GENERATION OF HOMOLOGOUS SEQUENCES
+###  GENERATION OF HOMOLOGOUS SEQUENCES
 <br>
 <br>
 Generation of homologous sequences, the program has two ways to search:
