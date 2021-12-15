@@ -16,7 +16,11 @@ This command receives as an argument:
 * -f / --file: Path to the align file.
 * -qs: Query sequence header name.
 * -hsp: Path to the homologous sequences .fasta file (requires ADMIT_HOMOLOGOUS parameter enabled).
- 
+
+This is an example of program execution:
+<br><br>
+<IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/execution_example_1.jpg">
+
 ### 2. config 
 
 This command receives as an argument:
