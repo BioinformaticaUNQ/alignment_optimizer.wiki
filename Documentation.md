@@ -53,6 +53,7 @@ By default, it is set to search for ENTREZ
 ***
 <br>
 <br>
+//////////////////////////////////////////////////////////////////
 ## 2) Filters and alignment improvements
 
 In this stage, two algorithms are carried out seeking to improve the initial alignment provided by the user. To determine if one alignment is better than another, a score calculation is performed using the CLUSTALW tool. This can be parameterized by the values loaded in the first stage.
