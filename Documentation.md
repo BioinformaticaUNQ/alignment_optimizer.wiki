@@ -6,19 +6,18 @@ Each section is explained in detail below.
 
 ***
 
-## 1) COMMANDS AND ARGUMENT FOR PROGRAM
+## 1) Configure the parameters and upload the files
 
-**PROGRAM COMMANDS**
+### Program Commands
 
-1. align 
-
+### 1. align 
 
 This command receives as an argument:
 * -f / --file: Path to the align file.
 * -qs: Query sequence header name.
 * -hsp: Path to the homologous sequences .fasta file (requires ADMIT_HOMOLOGOUS parameter enabled).
  
-2. config 
+### 2. config 
 
 This command receives as an argument:
 * -r: Reset the config.env file to default.
@@ -27,29 +26,28 @@ This command receives as an argument:
 
 > Valid keys to change :['ADMIT_HOMOLOGOUS', 'MATCH', 'MISMATCH', 'GAP_PENALTY', 'FILE_FORMAT', 'MIN_SEQUENCES', 'DB_HOMOLOGOUS_SEQUENCES', 'N_HOMOLOGOUS_SEQUENCES', 'PURIFY_START', 'PURIFY_END', 'GAPOPEN', 'GAPEXT', 'MATRIX']
 
-3. view_config
+### 3. view_config
 
 This command does not receive arguments, since it is only used to see information about the current parameters and those that come by default. <br>
+<br>
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/constants_example_2.jpg">
 
-**CONFIGURATION FILE CONFIG.ENV**
-<br>
-<br>
-The values that you can change for execution are these (except PATH, QUERY_SEQUENCE_HEADER and HOMOLOGOUS_SEQUENCES_PATH which are taken from the arguments passed through the console with the "align" command): <br>
+### Configuration file config.env
+
+The values that you can change for execution are these (except PATH, QUERY_SEQUENCE_HEADER and HOMOLOGOUS_SEQUENCES_PATH which are taken from the arguments passed through the console with the "align" command):
+<br><br>
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/constants_example_1.jpg">
 
-**GENERATION OF HOMOLOGOUS SEQUENCES**
-<br>
-<br>
-Generation of homologous sequences, the program has two ways to search:
-<br>
+### Generation of Homologous Sequences
+
+The program has two ways to search Homologous Sequences:
 * ENTREZ.
 * File .fasta (passed by argument (-hsp) when executing).
 
 > By default, it is set to search for ENTREZ.<br>
 > The sequences will be searched if it is configured in such a way that ADMIT_HOMOLOGOUS is set to 1 (Yes)
-<br>
-<br>
+
+***
 
 ## 2) Filters and alignment improvements
 
@@ -91,15 +89,8 @@ Below is an example of alignment improvements:
 ## 3) Generation of the phylogenetic tree and the output files
 
 - In console you will see the phylogenetic tree in ascii format.
-<br>
-<br>
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/tree_example_2.jpg">
-<br>
-<br>
+<br><br>
 - It will also show the directory where the phylogenetic tree is located in the newick format and the final alignment.
-<br>
-<br>
+<br><br>
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/tree_example_1.jpg">
-<br>
-<br>
-
