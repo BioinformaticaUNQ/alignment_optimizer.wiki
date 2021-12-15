@@ -27,6 +27,11 @@ This command receives as an argument:
 
 > Valid keys to change :['ADMIT_HOMOLOGOUS', 'MATCH', 'MISMATCH', 'GAP_PENALTY', 'FILE_FORMAT', 'MIN_SEQUENCES', 'DB_HOMOLOGOUS_SEQUENCES', 'N_HOMOLOGOUS_SEQUENCES', 'PURIFY_START', 'PURIFY_END', 'GAPOPEN', 'GAPEXT', 'MATRIX']
 
+3. view_config
+
+This command receives as an argument:
+* This command does not receive arguments, since it is only used to see information about the current parameters and those that come by default
+
 **CONFIGURATION FILE CONFIG.ENV**
 <br>
 <br>
