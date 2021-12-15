@@ -11,6 +11,20 @@ Each section is explained in detail below.
 //////////////////////////////////////////////////////////////////
 
 - CONFIGURACION DE PARAMETROS
+<br>
+<br>
+The program receives the following arguments for execution:
+* -f / --file: Path to the align file.
+* -qs: Query sequence header name.
+* -hsp: Path to the homologous sequences .fasta file (requires ADMIT_HOMOLOGOUS parameter enabled).
+<br>
+<br>
+Then we have the configuration arguments of the config.env file for the execution of the program:
+* -r: Reset the config.env file to default.
+* -k: Key from the config.env file.
+* -v: Value for the key.
+<br>
+<br>
 - ARGUMENTOS VALIDOS
 - CARGA DEL FASTA
 - GENERACION DE LAS SECUENCIAS HOMOLOGAS
