@@ -9,6 +9,14 @@ Each section is explained in detail below.
 ## 1) Configure the parameters and upload the files
 
 ### Program Commands
+All Commands available can be found executing command help. 
+Commands are -h or --help
+<br><br>
+<IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/help.jpg">
+
+Each command respond to commands -h or --help explaining the usage and the arguments required.Ex.
+
+<IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/align-help.jpg">
 
 ### 1. align 
 
