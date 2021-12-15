@@ -65,12 +65,15 @@ Below is an example of alignment improvements:
 
 - In console you will see the phylogenetic tree in ascii format.
 <br>
+<br>
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/tree_example_2.jpg">
 <br>
-- The console will also show the directory where the phylogenetic tree is in the newick format.
+<br>
+- It will also show the directory where the phylogenetic tree is in the newick format.
+<br>
 <br>
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/tree_example_1.jpg">
-
-
+<br>
+<br>
 //////////////////////////////////////////////////////////////////
 
