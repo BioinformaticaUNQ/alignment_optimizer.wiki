@@ -12,13 +12,13 @@ Each section is explained in detail below.
 <br>
 <br>
 Program commands:
-* align
-The program receives the incoming arguments for execution:
-<br>
-* -f / --file: Path to the align file.<br>
-*  -qs: Query sequence header name.<br>
-* -hsp: Path to the homologous sequences .fasta file (requires ADMIT_HOMOLOGOUS parameter enabled).<br>
-<br>
+* align <br>
+> This command receives as an argument:
+> <br>
+> * -f / --file: Path to the align file.<br>
+> *  -qs: Query sequence header name.<br>
+> * -hsp: Path to the homologous sequences .fasta file (requires ADMIT_HOMOLOGOUS parameter enabled).<br>
+> <br>
 Then we have the configuration arguments of the config.env file for the execution of the program:
 <br>
 * -r: Reset the config.env file to default.
