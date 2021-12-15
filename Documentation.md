@@ -51,7 +51,6 @@ Generation of homologous sequences, the program has two ways to search:
 > The sequences will be searched if it is configured in such a way that ADMIT_HOMOLOGOUS is set to 1 (Yes)
 <br>
 <br>
-//////////////////////////////////////////////////////////////////
 
 ## 2) Filters and alignment improvements
 
@@ -92,8 +91,6 @@ Below is an example of alignment improvements:
 
 ## 3) Generation of the phylogenetic tree and the output files
 
-//////////////////////////////////////////////////////////////////
-
 - In console you will see the phylogenetic tree in ascii format.
 <br>
 <br>
@@ -106,5 +103,4 @@ Below is an example of alignment improvements:
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/tree_example_1.jpg">
 <br>
 <br>
-//////////////////////////////////////////////////////////////////
 
