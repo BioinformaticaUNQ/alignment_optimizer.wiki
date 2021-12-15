@@ -20,7 +20,7 @@ Program commands: <br>
 >  -hsp: Path to the homologous sequences .fasta file (requires ADMIT_HOMOLOGOUS parameter enabled).<br>
  
 <br>
-2. config
+2. config <br>
 This command receives as an argument:<br>
 * -r: Reset the config.env file to default.<br>
 * -k: Key from the config.env file.<br>
