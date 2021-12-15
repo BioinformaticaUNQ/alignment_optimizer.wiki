@@ -36,7 +36,7 @@ This command receives as an argument:
 **CONFIGURATION FILE CONFIG.ENV**
 <br>
 <br>
-The values that you can change for the execution are these (except PATH, QUERY_SEQUENCE_HEADER and HOMOLOGOUS_SEQUENCES_PATH that are taken from the arguments passed through the console): <br>
+The values that you can change for execution are these (except PATH, QUERY_SEQUENCE_HEADER and HOMOLOGOUS_SEQUENCES_PATH which are taken from the arguments passed through the console with the "align" command): <br>
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/constants_example_1.jpg">
 
 **GENERATION OF HOMOLOGOUS SEQUENCES**
