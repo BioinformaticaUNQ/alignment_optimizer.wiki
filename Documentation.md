@@ -13,7 +13,7 @@ Each section is explained in detail below.
 - CONFIGURACION DE PARAMETROS
 <br>
 <br>
-The program receives the following arguments for execution:
+The program receives the incoming arguments for execution:
 <br>
 * -f / --file: Path to the align file.
 <br>
