@@ -14,14 +14,20 @@ Each section is explained in detail below.
 <br>
 <br>
 The program receives the following arguments for execution:
+<br>
 * -f / --file: Path to the align file.
+<br>
 * -qs: Query sequence header name.
+<br>
 * -hsp: Path to the homologous sequences .fasta file (requires ADMIT_HOMOLOGOUS parameter enabled).
 <br>
 <br>
 Then we have the configuration arguments of the config.env file for the execution of the program:
+<br>
 * -r: Reset the config.env file to default.
+<br>
 * -k: Key from the config.env file.
+<br>
 * -v: Value for the key.
 <br>
 <br>
