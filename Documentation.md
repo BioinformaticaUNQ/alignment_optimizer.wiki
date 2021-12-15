@@ -95,6 +95,7 @@ Below is an example of alignment improvements:
 - In console you will see the phylogenetic tree in ascii format.
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/tree_example_2.jpg">
 <br><br>
+
 - It will also show the directory where the phylogenetic tree is located in the newick format and the final alignment.
 <br><br>
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/tree_example_1.jpg">
