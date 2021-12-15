@@ -47,7 +47,8 @@ Generation of homologous sequences, the program has two ways to search:
 * File .fasta (passed by argument (-hsp) when executing).
 <br>
 <br>
-By default, it is set to search for ENTREZ
+By default, it is set to search for ENTREZ.<br>
+The sequences will be searched if it is configured in such a way that ADMIT_HOMOLOGOUS is set to 1 (Yes)
 ***
 <br>
 <br>
