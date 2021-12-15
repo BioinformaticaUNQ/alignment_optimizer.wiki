@@ -63,7 +63,8 @@ Below is an example of alignment improvements:
 
 //////////////////////////////////////////////////////////////////
 
-- ÁRBOL FILOGENÉTICO
+- In console you will see the phylogenetic tree in ascii format.
+<IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/tree_example_2.jpg">
 - ARCHIVOS DE SALIDA: ALINEACIÓN, ÁRBOL, ALGO MAS?
 - ¿?
 
