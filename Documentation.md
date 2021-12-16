@@ -32,7 +32,6 @@ This is an example of program execution:
 ### 2. config 
 
 This command receives as an argument:
-* -r: Reset the config.env file to default.
 * -k: Key from the config.env file.
 * -v: Value for the key.
 
@@ -44,6 +43,10 @@ This command does not receive arguments, since it is only used to see informatio
 <br>
 <IMG SRC="https://github.com/BioinformaticaUNQ/alignment_optimizer/blob/master/examples/constants_example_2.jpg">
 
+### 4. reset
+
+This command reset the config.env file to default values.
+<br><br>
 ### Configuration file config.env
 
 The values that you can change for execution are these (except PATH, QUERY_SEQUENCE_HEADER and HOMOLOGOUS_SEQUENCES_PATH which are taken from the arguments passed through the console with the "align" command):
