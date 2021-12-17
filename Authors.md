@@ -1,5 +1,4 @@
 + Borda Henry (BordaH)
-+ Fariña Alejandro (???)
 + Fernández Matías (MattFerzz)
 + Ituarte Federico (ItuFede)
 + Lajcha Juliana (jlajcha)
